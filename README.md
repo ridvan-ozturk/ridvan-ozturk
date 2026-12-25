@@ -6,7 +6,7 @@
 
 Bursa Uludağ Üniversitesinde Robotik ve Yapay Zekâ okuyorum. Robotik ve gömülü sistemlere ilgim var. Okulda öğrendiklerimi küçük projelerde denemeyi seviyorum. Burada ders projelerimi, kodlarımı ve proje notlarımı paylaşıyorum.
 
-**Şu sıralar kullandıklarım** · Python · ROS 2 · STM32 · Flutter · Autodesk Inventor
+**Şu sıralar kullandıklarım** · Python · ROS 2 · STM32 · Flutter 
 
 ## Projelerimden birkaç örnek
 
