@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+  <title>Rıdvan Öztürk · Robotik ve Yapay Zekâ Öğrencisi</title>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101b32"/>
+      <stop offset="1" stop-color="#153747"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0v24" fill="none" stroke="#a1c9db" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1000" height="330" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="330" fill="url(#background)"/>
+    <path d="M650 0H1000V330H582Z" fill="url(#grid)"/>
+    <path d="M650 0 582 330" stroke="#6dabbf" stroke-opacity=".25"/>
+    <g font-family="Segoe UI, Arial, sans-serif">
+      <rect x="62" y="69" width="28" height="3" rx="1.5" fill="#65dfbb"/>
+      <text x="102" y="76" fill="#9eeed7" font-size="16" font-weight="600">Merhaba, ben Rıdvan</text>
+      <text x="58" y="155" fill="#f5f8ff" font-size="66" font-weight="700">Rıdvan Öztürk</text>
+      <text x="62" y="204" fill="#d6e7f3" font-size="24">Robotik ve Yapay Zekâ Öğrencisi</text>
+      <text x="62" y="243" fill="#a9c4d8" font-size="19">Bursa Uludağ Üniversitesi</text>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M673 259H935M711 247h109M726 233h79" stroke="#8bb4c7" stroke-opacity=".55" stroke-width="2"/>
+      <path d="M764 231 721 143 805 81 870 124" stroke="#408c92" stroke-width="26"/>
+      <path d="M764 231 721 143 805 81 870 124" stroke="#9cead5" stroke-width="3"/>
+      <path d="m870 124 17 11m0 0 14-3 14 11m-28-8 4 15 14 10" stroke="#9cead5" stroke-width="3"/>
+      <path d="M903 94h20m-10-10v20M683 187h14m-7-7v14" stroke="#6dabbf" stroke-width="1.5"/>
+    </g>
+    <g fill="#122d3d" stroke="#9cead5" stroke-width="3">
+      <circle cx="764" cy="231" r="13"/><circle cx="721" cy="143" r="13"/>
+      <circle cx="805" cy="81" r="13"/><circle cx="870" cy="124" r="8"/>
+    </g>
+    <path d="M736 240h56l10 8h-76z" fill="#65dfbb"/>
+  </g>
+</svg>
